@@ -2,7 +2,7 @@
 
 # Jarngreipr Downloads
 
-<img src="https://img.shields.io/badge/total%20downloads-119%2C054-4F8FD0?style=for-the-badge" alt="total downloads: 119,054"/> <img src="https://img.shields.io/badge/releases-93-C46A2A?style=for-the-badge" alt="releases: 93"/> <img src="https://img.shields.io/badge/most%20downloaded-v2.7.1-2EA043?style=for-the-badge" alt="most downloaded: v2.7.1"/>
+<img src="https://img.shields.io/badge/total%20downloads-119%2C504-4F8FD0?style=for-the-badge" alt="total downloads: 119,504"/> <img src="https://img.shields.io/badge/releases-93-C46A2A?style=for-the-badge" alt="releases: 93"/> <img src="https://img.shields.io/badge/most%20downloaded-v2.7.1-2EA043?style=for-the-badge" alt="most downloaded: v2.7.1"/>
 
 _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngreipr/releases)._
 
@@ -12,10 +12,10 @@ _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngr
 
 | | |
 |---|---|
-| **Most downloaded** | [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) with **10,745** (9% of all downloads) |
-| **Latest release** | [v4.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.1), 5,255 downloads since 2026-12-06, about **1,051/day** |
-| **Average per release** | 1,280 (median 239) |
-| **Standard vs hidden** | 113,325 standard (95.2%), 5,729 hidden (4.8%) |
+| **Most downloaded** | [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) with **10,746** (9% of all downloads) |
+| **Latest release** | [v4.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.1), 5,686 downloads since 2026-12-06, about **947/day** |
+| **Average per release** | 1,284 (median 239) |
+| **Standard vs hidden** | 113,762 standard (95.2%), 5,742 hidden (4.8%) |
 | **Release candidates** | 647 downloads across 6 RCs |
 | **First release** | [v0.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v0.1) on 2025-11-22 |
 
@@ -23,19 +23,19 @@ _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngr
 
 | # | Release | Date | Downloads | |
 |---|---|---|---:|---|
-| 1 | [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) | 2026-08-14 | **10,745** | `████████████████████` |
-| 2 | [v2.8.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.0) | 2026-09-12 | **10,335** | `████████████████████` |
+| 1 | [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) | 2026-08-14 | **10,746** | `████████████████████` |
+| 2 | [v2.8.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.0) | 2026-09-12 | **10,336** | `████████████████████` |
 | 3 | [v2.8.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.2) | 2026-10-01 | **9,974** | `███████████████████░` |
-| 4 | [v3.1.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.1) | 2026-10-21 | **8,323** | `████████████████░░░░` |
-| 5 | [v3.1.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.3) | 2026-11-12 | **8,229** | `████████████████░░░░` |
+| 4 | [v3.1.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.1) | 2026-10-21 | **8,324** | `████████████████░░░░` |
+| 5 | [v3.1.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.3) | 2026-11-12 | **8,231** | `████████████████░░░░` |
 
 ## By version
 
 | Version | Releases | Downloads | Share |
 |---|---:|---:|---|
-| **4.x** | 11 | 22,745 | `████████░░░░░░░░░░░░` 19.1% |
-| **3.x** | 7 | 25,619 | `█████████░░░░░░░░░░░` 21.5% |
-| **2.x** | 20 | 60,420 | `████████████████████` 50.8% |
+| **4.x** | 11 | 23,188 | `████████░░░░░░░░░░░░` 19.4% |
+| **3.x** | 7 | 25,624 | `█████████░░░░░░░░░░░` 21.4% |
+| **2.x** | 20 | 60,422 | `████████████████████` 50.6% |
 | **1.x** | 28 | 8,315 | `███░░░░░░░░░░░░░░░░░` 7% |
 | **0.x** | 26 | 1,644 | `█░░░░░░░░░░░░░░░░░░░` 1.4% |
 
@@ -46,21 +46,21 @@ _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngr
 
 | Release | Date | Total | Standard | Hidden | |
 |---|---|---:|---:|---:|---|
-| [v4.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.1) | 2026-12-06 | **5,255** | 5,183 | 72 | `██████████░░░░░░░░░░` |
-| [v4.5.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.0) | 2026-12-04 | **3,396** | 3,330 | 66 | `███████░░░░░░░░░░░░░` |
+| [v4.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.1) | 2026-12-06 | **5,686** | 5,602 | 84 | `███████████░░░░░░░░░` |
+| [v4.5.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.0) | 2026-12-04 | **3,401** | 3,335 | 66 | `███████░░░░░░░░░░░░░` |
 | [v4.5.0-rc](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.0-rc) (RC) | 2026-12-02 | **12** | 8 | 4 | `█░░░░░░░░░░░░░░░░░░░` |
-| [v4.4.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.1) | 2026-12-01 | **3,212** | 3,156 | 56 | `██████░░░░░░░░░░░░░░` |
-| [v4.4.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.0) | 2026-11-29 | **2,199** | 2,149 | 50 | `█████░░░░░░░░░░░░░░░` |
-| [v4.3.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.3.0) | 2026-11-26 | **3,509** | 3,442 | 67 | `███████░░░░░░░░░░░░░` |
+| [v4.4.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.1) | 2026-12-01 | **3,213** | 3,157 | 56 | `██████░░░░░░░░░░░░░░` |
+| [v4.4.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.0) | 2026-11-29 | **2,203** | 2,152 | 51 | `█████░░░░░░░░░░░░░░░` |
+| [v4.3.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.3.0) | 2026-11-26 | **3,511** | 3,444 | 67 | `███████░░░░░░░░░░░░░` |
 | [v4.2.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.2.0) | 2026-11-26 | **879** | 857 | 22 | `██░░░░░░░░░░░░░░░░░░` |
 | [v4.1.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.1.0) | 2026-11-26 | **1,486** | 1,450 | 36 | `███░░░░░░░░░░░░░░░░░` |
 | [v4.0.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.0.3) | 2026-11-25 | **1,275** | 1,250 | 25 | `███░░░░░░░░░░░░░░░░░` |
 | [v4.0.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.0.2) | 2026-11-25 | **969** | 952 | 17 | `██░░░░░░░░░░░░░░░░░░` |
 | [v4.0.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.0.0) | 2026-11-24 | **553** | 544 | 9 | `██░░░░░░░░░░░░░░░░░░` |
-| [v3.1.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.3) | 2026-11-12 | **8,229** | 8,079 | 150 | `████████████████░░░░` |
-| [v3.1.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.2) | 2026-11-05 | **1,738** | 1,668 | 70 | `████░░░░░░░░░░░░░░░░` |
+| [v3.1.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.3) | 2026-11-12 | **8,231** | 8,081 | 150 | `████████████████░░░░` |
+| [v3.1.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.2) | 2026-11-05 | **1,740** | 1,670 | 70 | `████░░░░░░░░░░░░░░░░` |
 | [v3.1.2-rc](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.2-rc) (RC) | 2026-10-24 | **50** | 31 | 19 | `█░░░░░░░░░░░░░░░░░░░` |
-| [v3.1.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.1) | 2026-10-21 | **8,323** | 8,191 | 132 | `████████████████░░░░` |
+| [v3.1.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.1) | 2026-10-21 | **8,324** | 8,192 | 132 | `████████████████░░░░` |
 | [v3.1.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.1.0) | 2026-10-21 | **572** | 556 | 16 | `██░░░░░░░░░░░░░░░░░░` |
 | [v3.0.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.0.1) | 2026-10-20 | **2,309** | 2,261 | 48 | `█████░░░░░░░░░░░░░░░` |
 | [v3.0.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v3.0.0) | 2026-10-15 | **4,398** | 4,305 | 93 | `█████████░░░░░░░░░░░` |
@@ -68,9 +68,9 @@ _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngr
 | [v2.8.3](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.3) | 2026-10-12 | **3,067** | 3,014 | 53 | `██████░░░░░░░░░░░░░░` |
 | [v2.8.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.2) | 2026-10-01 | **9,974** | 9,825 | 149 | `███████████████████░` |
 | [v2.8.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.1) (RC) | 2026-09-16 | **241** | 197 | 44 | `█░░░░░░░░░░░░░░░░░░░` |
-| [v2.8.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.0) | 2026-09-12 | **10,335** | 10,151 | 184 | `████████████████████` |
+| [v2.8.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.8.0) | 2026-09-12 | **10,336** | 10,152 | 184 | `████████████████████` |
 | [v2.7.2](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.2) | 2026-09-05 | **5,589** | 5,479 | 110 | `███████████░░░░░░░░░` |
-| [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) (most) | 2026-08-14 | **10,745** | 10,540 | 205 | `████████████████████` |
+| [v2.7.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.1) (most) | 2026-08-14 | **10,746** | 10,541 | 205 | `████████████████████` |
 | [v2.7.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.7.0) | 2026-08-13 | **322** | 312 | 10 | `█░░░░░░░░░░░░░░░░░░░` |
 | [v2.6.0](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.6.0) | 2026-07-02 | **4,925** | 4,580 | 345 | `██████████░░░░░░░░░░` |
 | [v2.5.1](https://github.com/BrianJr03/Jarngreipr/releases/tag/v2.5.1) | 2026-06-25 | **1,340** | 1,161 | 179 | `███░░░░░░░░░░░░░░░░░` |
@@ -142,4 +142,4 @@ _Every APK downloaded from [GitHub releases](https://github.com/BrianJr03/Jarngr
 
 </details>
 
-_Updated 2026-12-11 by the Wiki Downloads workflow._
+_Updated 2026-12-12 by the Wiki Downloads workflow._
